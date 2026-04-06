@@ -643,7 +643,7 @@ Read some of my posts:
         className="border-t border-slate-200 py-8 text-center text-sm text-slate-500 bg-white"
       >
         <p>
-          © {new Date().getFullYear()} DIMA. Built with Next.js & Framer
+          © {new Date().getFullYear()} DIMA. || All Rights Reserved
           Motion.
         </p>
       </motion.footer>
